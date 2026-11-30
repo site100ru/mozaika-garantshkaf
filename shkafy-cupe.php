@@ -113,12 +113,12 @@ include "header.php"; ?>
 								</button>
 								<div class="collapse navbar-collapse" id="mobail-header-collapse">
 									<?php wp_nav_menu([
-         	"theme_location" => "mobail-header-collapse",
-         	"container" => false,
-         	"menu_class" => "",
-         	"fallback_cb" => "__return_false",
-         	"items_wrap" =>
-         		'
+									"theme_location" => "mobail-header-collapse",
+									"container" => false,
+									"menu_class" => "",
+									"fallback_cb" => "__return_false",
+									"items_wrap" =>
+									'
 												<ul id="%1$s" class="navbar-nav align-items-center ms-auto mb-2 mb-lg-0 %2$s">%3$s
 													<!-- Mobile menu -->
 													<li class="nav-item d-lg-none mobile-item">
@@ -129,8 +129,8 @@ include "header.php"; ?>
 													<li class="nav-item d-lg-none mobile-item">
 														<div>
 															<img  src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
+									get_stylesheet_directory_uri() .
+									'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
 															<span><?php echo $address; ?></span>
 								</div>
 								<a class="nav-link top-menu-tel pt-1 pb-1" href="tel:89856445775">
@@ -138,34 +138,34 @@ include "header.php"; ?>
 								</a>
 								<div class="mb-2" style="font-size: 12px;  font-family: Gilroy-Light;  text-transform: none;">
 									<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/clock-ico.svg" style="width: 10px; position: relative; top: 3px" class="me-1 mb-2" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/clock-ico.svg" style="width: 10px; position: relative; top: 3px" class="me-1 mb-2" />
 									Ежедневно с 8:00 до 22:00
 								</div>
 								</li>
 								<li class="nav-item d-lg-none pb-4">
 									<a class="ico-button pe-2" href="https://wa.me/79856445775?web=1&app_absent=1" target="blank">
 										<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/whatsapp-ico.svg" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/whatsapp-ico.svg" />
 									</a>
 									<a class="ico-button pe-2" href="https://t.me/+79856445775" target="blank">
 										<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/telegram-ico.svg" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/telegram-ico.svg" />
 									</a>
 									<a class="ico-button pe-0" href="https://max.ru/u/f9LHodD0cOJpxVina4POaWorB_iFOHaIWOB_hVCMqBZT5lketcgqeZcBwAc" target="blank">
 										<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/max-ico.svg" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/max-ico.svg" />
 									</a>
 								</li>
 								<!-- End mobile menu -->
 								</ul>
 								',
-         	"depth" => 2,
-         	"walker" => new bootstrap_5_wp_nav_menu_walker(),
-         ]); ?>
+									"depth" => 2,
+									"walker" => new bootstrap_5_wp_nav_menu_walker(),
+		 ]); ?>
 							</div><!-- /#mobail-header-collapse -->
 					</div><!-- /.container -->
 					</nav>
@@ -275,12 +275,12 @@ include "header.php"; ?>
 				</button>
 				<div class="collapse navbar-collapse" id="sliding-header-collapse">
 					<?php wp_nav_menu([
-     	"theme_location" => "sliding-header-collapse",
-     	"container" => false,
-     	"menu_class" => "",
-     	"fallback_cb" => "__return_false",
-     	"items_wrap" =>
-     		'
+					"theme_location" => "sliding-header-collapse",
+					"container" => false,
+					"menu_class" => "",
+					"fallback_cb" => "__return_false",
+					"items_wrap" =>
+					'
 								<ul id="%1$s" class="navbar-nav ms-auto mb-2 mb-lg-0 %2$s">%3$s
 									<!-- Mobile menu -->
 									<li class="nav-item d-lg-none mobile-item">
@@ -291,43 +291,43 @@ include "header.php"; ?>
 									<li  class="nav-item d-lg-none mobile-item mobile-schedule mb-md-2">
 										<div class="location-block">
 											<img  src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
+					get_stylesheet_directory_uri() .
+					'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
 											<span>' .
-     		$address .
-     		'</span>
+					$address .
+					'</span>
 										</div>
 										<a  class="nav-link top-menu-tel pt-1 pb-1"  href="tel:89856445775">
 											8 (985) 644-57-75
 										</a>
 										<img  src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/clock-ico.svg"  style="width: 10px; position: relative; top: 2px"  class="me-1 mb-2"/>
+					get_stylesheet_directory_uri() .
+					'/img/ico/clock-ico.svg"  style="width: 10px; position: relative; top: 2px"  class="me-1 mb-2"/>
 										Ежедневно с 8:00 до 22:00
 									</li>
 									<li class="nav-item d-lg-none pt-2 pb-4">
 										<a class="ico-button pe-2 text-decoration-none" href="https://wa.me/79856445775?web=1&app_absent=1" target="blank">
 											<img src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/whatsapp-ico.svg" />
+					get_stylesheet_directory_uri() .
+					'/img/ico/whatsapp-ico.svg" />
 										</a>
 										<a class="ico-button pe-2 text-decoration-none" href="https://t.me/+79856445775" target="blank">
 											<img src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/telegram-ico.svg" />
+					get_stylesheet_directory_uri() .
+					'/img/ico/telegram-ico.svg" />
 										</a>
 										<a class="ico-button pe-0 text-decoration-none" href="https://max.ru/u/f9LHodD0cOJpxVina4POaWorB_iFOHaIWOB_hVCMqBZT5lketcgqeZcBwAc" target="blank">
 											<img src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/max-ico.svg" />
+					get_stylesheet_directory_uri() .
+					'/img/ico/max-ico.svg" />
 										</a>
 									</li>
 									<!-- End mobile menu -->
 								</ul>
 							',
-     	"depth" => 2,
-     	"walker" => new bootstrap_5_wp_nav_menu_walker(),
-     ]); ?>
+					"depth" => 2,
+					"walker" => new bootstrap_5_wp_nav_menu_walker(),
+	 ]); ?>
 				</div>
 			</div>
 		</nav>
@@ -360,7 +360,7 @@ include "header.php"; ?>
 				<div class="col-12 col-md-6 mb-3 mb-md-0 section-image order-1 order-md-0">
 					<div class="single-image-wrapper">
 						<div class="approximation img-wrapper position-relative gallery-2691">
-							<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card/action-card.webp" class="d-block w-100 single-product-img rounded-large" loading="lazy" alt="Скидка до 25%. Акция до 30 ноября">
+							<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card/action-card.webp" class="d-block w-100 single-product-img rounded-large" loading="lazy" alt="Скидка до 25%. Акция до 31 декабря">
 						</div>
 					</div>
 				</div>
@@ -368,7 +368,7 @@ include "header.php"; ?>
 				<div class="col-12 col-md-6 mb-0 section-image order-1 order-md-0">
 					<div class="single-image-wrapper">
 						<div class="approximation img-wrapper position-relative gallery-2691">
-							<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card/action-card-2.webp" class="d-block w-100 single-product-img rounded-large" loading="lazy" alt="Беспроцентная рассрочка на 1 год. Акция до 30 ноября">
+							<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card/action-card-2.webp" class="d-block w-100 single-product-img rounded-large" loading="lazy" alt="Беспроцентная рассрочка на 1 год. Акция до 31 декабря">
 						</div>
 					</div>
 				</div>
@@ -405,109 +405,109 @@ include "header.php"; ?>
 
 			<div class="col-md-9">
 				<?php
-    // Получаем все записи портфолио
-    $args = [
-    	"post_type" => "portfolio",
-    	"numberposts" => 15,
-    	"posts_per_page" => 15,
-    	"portfolio-cat" => "021-шкафы-купе",
-    ];
+				// Получаем все записи портфолио
+				$args = [
+				"post_type" => "portfolio",
+				"numberposts" => 15,
+				"posts_per_page" => 15,
+				"portfolio-cat" => "021-шкафы-купе",
+				];
 
-    $query = new WP_Query($args);
-    $all_images = []; // Массив всех изображений
-    $portfolio_data = []; // Данные портфолио
-    $image_index = 0; // Глобальный индекс изображений
+				$query = new WP_Query($args);
+				$all_images = []; // Массив всех изображений
+				$portfolio_data = []; // Данные портфолио
+				$image_index = 0; // Глобальный индекс изображений
 
-    // Собираем все изображения в один массив
-    while ($query->have_posts()):
-    	$query->the_post();
-    	$portfolio_images = [];
+				// Собираем все изображения в один массив
+				while ($query->have_posts()):
+					$query->the_post();
+					$portfolio_images = [];
 
-    	// Собираем изображения текущего портфолио
-    	for ($i = 1; $i <= 9; $i++) {
-    		$img_url = get_post_meta($post->ID, "_img-" . $i, true);
-    		if ($img_url) {
-    			$portfolio_images[] = $img_url;
-    			$all_images[] = [
-    				"url" => $img_url,
-    				"portfolio_id" => $post->ID,
-    				"portfolio_title" => get_the_title(),
-    			];
-    		}
-    	}
+					// Собираем изображения текущего портфолио
+					for ($i = 1; $i <= 9; $i++) {
+						$img_url = get_post_meta($post->ID, "_img-" . $i, true);
+						if ($img_url) {
+							$portfolio_images[] = $img_url;
+							$all_images[] = [
+								"url" => $img_url,
+								"portfolio_id" => $post->ID,
+								"portfolio_title" => get_the_title(),
+							];
+						}
+					}
 
-    	// Сохраняем данные портфолио
-    	if (!empty($portfolio_images)) {
-    		$portfolio_data[] = [
-    			"id" => $post->ID,
-    			"title" => get_the_title(),
-    			"images" => $portfolio_images,
-    			"start_index" => $image_index, // С какого индекса начинается в общем массиве
-    		];
-    		$image_index += count($portfolio_images);
-    	}
-    endwhile;
-    wp_reset_postdata();
+					// Сохраняем данные портфолио
+					if (!empty($portfolio_images)) {
+						$portfolio_data[] = [
+							"id" => $post->ID,
+							"title" => get_the_title(),
+							"images" => $portfolio_images,
+							"start_index" => $image_index, // С какого индекса начинается в общем массиве
+						];
+						$image_index += count($portfolio_images);
+					}
+	endwhile;
+				wp_reset_postdata();
 
-    /**
-     * Алгоритм равномерного распределения элементов по колонкам (Balanced Column Distribution)
-     *
-     * Принцип работы: каждый новый элемент добавляется в колонку с наименьшей текущей высотой.
-     * Это помогает избежать ситуации, когда одна колонка становится значительно выше других.
-     *
-     * @var array $columns Массив колонок с элементами
-     * @var array $column_heights Счетчики высоты каждой колонки в пикселях
-     */
+				/**
+				 * Алгоритм равномерного распределения элементов по колонкам (Balanced Column Distribution)
+				 *
+				 * Принцип работы: каждый новый элемент добавляется в колонку с наименьшей текущей высотой.
+				 * Это помогает избежать ситуации, когда одна колонка становится значительно выше других.
+				 *
+				 * @var array $columns Массив колонок с элементами
+				 * @var array $column_heights Счетчики высоты каждой колонки в пикселях
+				 */
 
-    // Умное распределение постов по 3 колонкам для выравнивания высоты
-    $columns = [[], [], []];
-    $column_heights = [0, 0, 0]; // Примерная высота каждой колонки
+				// Умное распределение постов по 3 колонкам для выравнивания высоты
+				$columns = [[], [], []];
+				$column_heights = [0, 0, 0]; // Примерная высота каждой колонки
 
-    foreach ($portfolio_data as $portfolio) {
-    	// Находим колонку с наименьшей высотой
-    	$min_height_column = array_search(min($column_heights), $column_heights);
+				foreach ($portfolio_data as $portfolio) {
+					// Находим колонку с наименьшей высотой
+					$min_height_column = array_search(min($column_heights), $column_heights);
 
-    	// Добавляем пост в эту колонку
-    	$columns[$min_height_column][] = $portfolio;
+					// Добавляем пост в эту колонку
+					$columns[$min_height_column][] = $portfolio;
 
-    	// Более точная оценка высоты на основе первого изображения
-    	$first_image = $portfolio["images"][0];
-    	$estimated_height = 250; // Базовая высота
+					// Более точная оценка высоты на основе первого изображения
+					$first_image = $portfolio["images"][0];
+					$estimated_height = 250; // Базовая высота
 
-    	// Пытаемся получить размеры изображения для более точного расчета
-    	$image_path = str_replace(home_url(), ABSPATH, $first_image);
-    	if (file_exists($image_path)) {
-    		$image_size = getimagesize($image_path);
-    		if ($image_size) {
-    			$width = $image_size[0];
-    			$height = $image_size[1];
-    			// Рассчитываем высоту при фиксированной ширине колонки (примерно 400px)
-    			$estimated_height = ($height / $width) * 400;
-    			// Ограничиваем минимум и максимум
-    			$estimated_height = max(200, min(400, $estimated_height));
-    		}
-    	}
+					// Пытаемся получить размеры изображения для более точного расчета
+					$image_path = str_replace(home_url(), ABSPATH, $first_image);
+					if (file_exists($image_path)) {
+						$image_size = getimagesize($image_path);
+						if ($image_size) {
+							$width = $image_size[0];
+							$height = $image_size[1];
+							// Рассчитываем высоту при фиксированной ширине колонки (примерно 400px)
+							$estimated_height = ($height / $width) * 400;
+							// Ограничиваем минимум и максимум
+							$estimated_height = max(200, min(400, $estimated_height));
+						}
+					}
 
-    	// Добавляем небольшой отступ
-    	$estimated_height += 30;
+					// Добавляем небольшой отступ
+					$estimated_height += 30;
 
-    	$column_heights[$min_height_column] += $estimated_height;
-    }
-    ?>
+					$column_heights[$min_height_column] += $estimated_height;
+				}
+				?>
 
 				<div class="row portfolio-columns">
 					<?php foreach ($columns as $column_posts): ?>
 						<?php if (!empty($column_posts)): ?>
 							<div class="col-lg-4 col-md-6 col-sm-12 portfolio-column">
-								<?php foreach ($column_posts as $portfolio): ?>
+							<?php foreach ($column_posts as $portfolio): ?>
 									<div class="portfolio-item mb-4">
-										<?php $image_count = count($portfolio["images"]); ?>
+								<?php $image_count = count($portfolio["images"]); ?>
 
-										<?php if ($image_count > 1): ?>
+								<?php if ($image_count > 1): ?>
 											<div id="carousel-<?php echo $portfolio["id"]; ?>" class="carousel slide" data-bs-ride="carousel"
 												data-bs-interval="999999999">
 												<div class="carousel-indicators" style="bottom: 5%;">
-													<?php for ($i = 0; $i < $image_count; $i++): ?>
+									<?php for ($i = 0; $i < $image_count; $i++): ?>
 														<button type="button" data-bs-target="#carousel-<?php echo $portfolio["id"]; ?>"
 															data-bs-slide-to="<?php echo $i; ?>" <?php echo $i === 0 ? 'class="active"' : ""; ?>
 															aria-label="Slide <?php echo $i + 1; ?>"></button>
@@ -515,7 +515,7 @@ include "header.php"; ?>
 												</div>
 
 												<div class="carousel-inner">
-													<?php foreach ($portfolio["images"] as $index => $img_url): ?>
+									<?php foreach ($portfolio["images"] as $index => $img_url): ?>
 														<div class="carousel-item <?php echo $index === 0 ? "active" : ""; ?>">
 															<a href="#" onclick="openGallery(<?php echo $portfolio["start_index"] + $index; ?>); return false;">
 																<div class="single-product-img approximation position-relative">
@@ -615,7 +615,7 @@ function openGallery(startIndex) {
 
   // Уничтожаем предыдущий экземпляр карусели если есть
   if (galleryCarousel) {
-    galleryCarousel.dispose();
+	galleryCarousel.dispose();
   }
 
   // Сначала устанавливаем активные элементы
@@ -623,8 +623,8 @@ function openGallery(startIndex) {
 
   // Создаем новый экземпляр карусели
   galleryCarousel = new bootstrap.Carousel(carouselElement, {
-    interval: false,
-    wrap: true
+	interval: false,
+	wrap: true
   });
 }
 
@@ -634,20 +634,20 @@ function closeGallery() {
 
   // Уничтожаем карусель при закрытии
   if (galleryCarousel) {
-    galleryCarousel.dispose();
-    galleryCarousel = null;
+	galleryCarousel.dispose();
+	galleryCarousel = null;
   }
 }
 
 function updateActiveIndicator(index) {
   // Убираем active у всех индикаторов
   document.querySelectorAll('#mainGallery .carousel-indicators button').forEach(btn => {
-    btn.classList.remove('active');
+	btn.classList.remove('active');
   });
 
   // Убираем active у всех слайдов
   document.querySelectorAll('#mainGallery .carousel-item').forEach(item => {
-    item.classList.remove('active');
+	item.classList.remove('active');
   });
 
   // Добавляем active к нужным элементам
@@ -661,25 +661,25 @@ function updateActiveIndicator(index) {
 // Закрытие по клику на фон
 document.getElementById('galleryModal').addEventListener('click', function(e) {
   if (e.target === this) {
-    closeGallery();
+	closeGallery();
   }
 });
 
 // Закрытие по ESC
 document.addEventListener('keydown', function(e) {
   if (e.key === 'Escape') {
-    closeGallery();
+	closeGallery();
   }
 
   // Навигация стрелками только если модальное окно открыто
   if (document.getElementById('galleryModal').style.display === 'block' && galleryCarousel) {
-    if (e.key === 'ArrowLeft') {
-      e.preventDefault();
-      galleryCarousel.prev();
-    } else if (e.key === 'ArrowRight') {
-      e.preventDefault();
-      galleryCarousel.next();
-    }
+	if (e.key === 'ArrowLeft') {
+	  e.preventDefault();
+	  galleryCarousel.prev();
+	} else if (e.key === 'ArrowRight') {
+	  e.preventDefault();
+	  galleryCarousel.next();
+	}
   }
 });
 </script>
@@ -760,18 +760,18 @@ document.addEventListener('keydown', function(e) {
 					</div>
 				</div>
 				<script>
-        function play() {
-          document.getElementById("video-player").play();
-          document.getElementById("play-circle").style.display = "none";
-          document.getElementById("stop-circle").style.display = "block";
-        }
+		function play() {
+		  document.getElementById("video-player").play();
+		  document.getElementById("play-circle").style.display = "none";
+		  document.getElementById("stop-circle").style.display = "block";
+		}
 
-        function pause() {
-          document.getElementById("video-player").pause();
-          document.getElementById("stop-circle").style.display = "none";
-          document.getElementById("play-circle").style.display = "block";
-        }
-        </script>
+		function pause() {
+		  document.getElementById("video-player").pause();
+		  document.getElementById("stop-circle").style.display = "none";
+		  document.getElementById("play-circle").style.display = "block";
+		}
+		</script>
 			</div>
 		</div>
 	</div>
@@ -929,7 +929,7 @@ document.addEventListener('keydown', function(e) {
 							</a>
 						</div>
 
-                    </div>
+					</div>
 				</div>
 			</div>
 		</div>
@@ -1235,49 +1235,49 @@ function question1() {
   var question = "question1";
 
   if (document.getElementById("customRadioInline1").checked == true) {
-    var answer = "Шкаф-купе в прихожую";
+	var answer = "Шкаф-купе в прихожую";
   } else if (
-    document.getElementById("customRadioInline2").checked == true
+	document.getElementById("customRadioInline2").checked == true
   ) {
-    var answer = "Шкаф-купе в гостиную";
+	var answer = "Шкаф-купе в гостиную";
   } else if (
-    document.getElementById("customRadioInline3").checked == true
+	document.getElementById("customRadioInline3").checked == true
   ) {
-    var answer = "Гардеробная";
+	var answer = "Гардеробная";
   } else if (
-    document.getElementById("customRadioInline4").checked == true
+	document.getElementById("customRadioInline4").checked == true
   ) {
-    var answer = "Встроенный шкаф-купе";
+	var answer = "Встроенный шкаф-купе";
   } else if (
-    document.getElementById("customRadioInline5").checked == true
+	document.getElementById("customRadioInline5").checked == true
   ) {
-    var answer = "Шкаф-купе в спальню";
+	var answer = "Шкаф-купе в спальню";
   } else if (
-    document.getElementById("customRadioInline6").checked == true
+	document.getElementById("customRadioInline6").checked == true
   ) {
-    var answer = "Угловой шкаф-купе";
+	var answer = "Угловой шкаф-купе";
   } else if (
-    document.getElementById("customRadioInline7").checked == true
+	document.getElementById("customRadioInline7").checked == true
   ) {
-    var answer = "Зеркальный шкаф-купе";
+	var answer = "Зеркальный шкаф-купе";
   } else if (
-    document.getElementById("customRadioInline8").checked == true
+	document.getElementById("customRadioInline8").checked == true
   ) {
-    var answer = "Корпусный шкафы-купе";
+	var answer = "Корпусный шкафы-купе";
   }
 
   $.ajax({
-    type: "POST",
-    url: "quiz-action.php",
-    data: {
-      question,
-      answer
-    },
-    dataType: "html",
-    success: function(data) {
-      var p = document.getElementById("quiz-container");
-      p.innerHTML = data;
-    },
+	type: "POST",
+	url: "quiz-action.php",
+	data: {
+	  question,
+	  answer
+	},
+	dataType: "html",
+	success: function(data) {
+	  var p = document.getElementById("quiz-container");
+	  p.innerHTML = data;
+	},
   });
 }
 
@@ -1289,20 +1289,20 @@ function question2() {
   var answer4 = document.getElementById("depth").value;
 
   $.ajax({
-    type: "POST",
-    url: "quiz-action.php",
-    data: {
-      question,
-      answer1,
-      answer2,
-      answer3,
-      answer4
-    },
-    dataType: "html",
-    success: function(data) {
-      var p = document.getElementById("quiz-container");
-      p.innerHTML = data;
-    },
+	type: "POST",
+	url: "quiz-action.php",
+	data: {
+	  question,
+	  answer1,
+	  answer2,
+	  answer3,
+	  answer4
+	},
+	dataType: "html",
+	success: function(data) {
+	  var p = document.getElementById("quiz-container");
+	  p.innerHTML = data;
+	},
   });
 }
 
@@ -1310,27 +1310,27 @@ function question3() {
   var question = "question3";
 
   if (document.getElementById("customRadioInline1").checked == true) {
-    var answer = "2 двери";
+	var answer = "2 двери";
   } else if (document.getElementById("customRadioInline2").checked == true) {
-    var answer = "3 двери";
+	var answer = "3 двери";
   } else if (document.getElementById("customRadioInline3").checked == true) {
-    var answer = "4 двери";
+	var answer = "4 двери";
   } else if (document.getElementById("customRadioInline4").checked == true) {
-    var answer = "5 и более дверей";
+	var answer = "5 и более дверей";
   }
 
   $.ajax({
-    type: "POST",
-    url: "quiz-action.php",
-    data: {
-      question,
-      answer
-    },
-    dataType: "html",
-    success: function(data) {
-      var p = document.getElementById("quiz-container");
-      p.innerHTML = data;
-    },
+	type: "POST",
+	url: "quiz-action.php",
+	data: {
+	  question,
+	  answer
+	},
+	dataType: "html",
+	success: function(data) {
+	  var p = document.getElementById("quiz-container");
+	  p.innerHTML = data;
+	},
   });
 }
 </script>
@@ -1362,17 +1362,17 @@ function question3() {
 /* Адаптивные стили */
 @media (max-width: 767.98px) {
   :root {
-    --section-margin-bottom: 2rem;
-    --title-font-size: 1.5rem;
-    --text-font-size: 1rem;
+	--section-margin-bottom: 2rem;
+	--title-font-size: 1.5rem;
+	--text-font-size: 1rem;
   }
 }
 
 @media (max-width: 575.98px) {
   :root {
-    --section-margin-bottom: 1.5rem;
-    --title-font-size: 1.25rem;
-    --text-font-size: 0.9rem;
+	--section-margin-bottom: 1.5rem;
+	--title-font-size: 1.25rem;
+	--text-font-size: 0.9rem;
   }
 }
 

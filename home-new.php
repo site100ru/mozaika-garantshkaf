@@ -241,17 +241,17 @@ if (isset($_GET["product"])) {
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<meta property="og:title" content="<?php echo get_bloginfo("name"); ?> — <?php
- echo get_bloginfo("description");
- echo $location;
- ?>" />
+	echo get_bloginfo("description");
+	echo $location;
+	?>" />
 	<meta name="description" content="<?php
- echo get_bloginfo("description");
- echo $location;
- ?>" />
+	echo get_bloginfo("description");
+	echo $location;
+	?>" />
 	<meta property="og:description" content="<?php
- echo get_bloginfo("description");
- echo $location;
- ?>" />
+	echo get_bloginfo("description");
+	echo $location;
+	?>" />
 
 	<!-- Bootstrap CSS -->
 	<link rel="stylesheet" href="<?php echo get_stylesheet_directory_uri(); ?>/css/bootstrap.min.css" rel="stylesheet" />
@@ -265,13 +265,13 @@ if (isset($_GET["product"])) {
 	<link rel="shortcut icon" href="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/favicon-light-1.svg" type="image/x-icon" id="favicon">
 
 	<title><?php echo get_bloginfo("name"); ?> — <?php
- echo get_bloginfo("description");
- echo $location;
- ?></title>
+	echo get_bloginfo("description");
+	echo $location;
+	?></title>
 
 	<?php if ($counter_head = get_theme_mod("mytheme_counter_head")): ?>
 	<!-- Код счетчика (head) -->
-	<?php echo $counter_head; ?>
+		<?php echo $counter_head; ?>
 	<?php endif; ?>
 </head>
 
@@ -283,9 +283,9 @@ if (isset($_GET["product"])) {
 	<?php $theme_uri = get_stylesheet_directory_uri(); ?>
 
 	<!-- ==========================================================================
-     HERO — верхняя плашка, меню и контент над фоном
-     (фон new-main.jpg задаётся в css/new.css для .hero)
-     ========================================================================== -->
+	 HERO — верхняя плашка, меню и контент над фоном
+	 (фон new-main.jpg задаётся в css/new.css для .hero)
+	 ========================================================================== -->
 	<section class="hero">
 
 		<!-- Шапка: плашка + линия + меню (скрывается ≤992px, на их месте — sliding-header) -->
@@ -340,12 +340,12 @@ if (isset($_GET["product"])) {
 								</button>
 								<div class="collapse navbar-collapse" id="mobail-header-collapse">
 									<?php wp_nav_menu([
-         	"theme_location" => "mobail-header-collapse",
-         	"container" => false,
-         	"menu_class" => "",
-         	"fallback_cb" => "__return_false",
-         	"items_wrap" =>
-         		'
+									"theme_location" => "mobail-header-collapse",
+									"container" => false,
+									"menu_class" => "",
+									"fallback_cb" => "__return_false",
+									"items_wrap" =>
+									'
 										<ul id="%1$s" class="navbar-nav align-items-center ms-auto mb-2 mb-lg-0 %2$s">%3$s
 											<!-- Mobile menu -->
 											<li class="nav-item d-lg-none mobile-item">
@@ -356,45 +356,45 @@ if (isset($_GET["product"])) {
 											<li class="nav-item d-lg-none mobile-item">
 												<div>
 													<img  src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
+									get_stylesheet_directory_uri() .
+									'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
 													<span>' .
-         		$address .
-         		'</span>
+									$address .
+									'</span>
 										</div>
 										<a class="nav-link top-menu-tel pt-1 pb-1" href="tel:89856445775">
 											8 (985) 644-57-75
 										</a>
 										<div class="mb-2" style="font-size: 12px;  font-family: Gilroy-Light;  text-transform: none;">
 											<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/clock-ico.svg" style="width: 10px; position: relative; top: 3px" class="me-1 mb-2" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/clock-ico.svg" style="width: 10px; position: relative; top: 3px" class="me-1 mb-2" />
 											Ежедневно с 8:00 до 22:00
 										</div>
 										</li>
 										<li class="nav-item d-lg-none pb-4">
 											<a class="ico-button pe-2" href="https://wa.me/79856445775?web=1&app_absent=1" target="blank">
 												<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/whatsapp-ico.svg" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/whatsapp-ico.svg" />
 											</a>
 											<a class="ico-button pe-2" href="https://t.me/+79856445775" target="blank">
 												<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/telegram-ico.svg" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/telegram-ico.svg" />
 											</a>
 											<a class="ico-button pe-0" href="https://max.ru/u/f9LHodD0cOJpxVina4POaWorB_iFOHaIWOB_hVCMqBZT5lketcgqeZcBwAc" target="blank">
 												<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/max-ico.svg" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/max-ico.svg" />
 											</a>
 										</li>
 										<!-- End mobile menu -->
 										</ul>
 										',
-         	"depth" => 2,
-         	"walker" => new bootstrap_5_wp_nav_menu_walker(),
-         ]); ?>
+									"depth" => 2,
+									"walker" => new bootstrap_5_wp_nav_menu_walker(),
+		 ]); ?>
 								</div><!-- /#mobail-header-collapse -->
 							</div><!-- /.container -->
 						</nav>
@@ -489,12 +489,12 @@ if (isset($_GET["product"])) {
 				</button>
 				<div class="collapse navbar-collapse" id="sliding-header-collapse">
 					<?php wp_nav_menu([
-     	"theme_location" => "sliding-header-collapse",
-     	"container" => false,
-     	"menu_class" => "",
-     	"fallback_cb" => "__return_false",
-     	"items_wrap" =>
-     		'
+					"theme_location" => "sliding-header-collapse",
+					"container" => false,
+					"menu_class" => "",
+					"fallback_cb" => "__return_false",
+					"items_wrap" =>
+					'
 								<ul id="%1$s" class="navbar-nav ms-auto mb-2 mb-lg-0 %2$s">%3$s
 									<!-- Mobile menu -->
 									<li class="nav-item d-lg-none mobile-item">
@@ -505,58 +505,58 @@ if (isset($_GET["product"])) {
 									<li  class="nav-item d-lg-none mobile-item mobile-schedule mb-md-2">
 										<div class="location-block">
 											<img  src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
+					get_stylesheet_directory_uri() .
+					'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
 											<span>' .
-     		$address .
-     		'</span>
+					$address .
+					'</span>
 										</div>
 										<a  class="nav-link top-menu-tel pt-1 pb-1"  href="tel:89856445775">
 											8 (985) 644-57-75
 										</a>
 										<img  src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/clock-ico.svg"  style="width: 10px; position: relative; top: 2px"  class="me-1 mb-2"/>
+					get_stylesheet_directory_uri() .
+					'/img/ico/clock-ico.svg"  style="width: 10px; position: relative; top: 2px"  class="me-1 mb-2"/>
 										Ежедневно с 8:00 до 22:00
 									</li>
 									<li class="nav-item d-lg-none pt-2 pb-4">
 										<a class="ico-button pe-2 text-decoration-none" href="https://wa.me/79856445775?web=1&app_absent=1" target="blank">
 											<img src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/whatsapp-ico.svg" />
+					get_stylesheet_directory_uri() .
+					'/img/ico/whatsapp-ico.svg" />
 										</a>
 										<a class="ico-button pe-2 text-decoration-none" href="https://t.me/+79856445775" target="blank">
 											<img src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/telegram-ico.svg" />
+					get_stylesheet_directory_uri() .
+					'/img/ico/telegram-ico.svg" />
 										</a>
 										<a class="ico-button pe-0 text-decoration-none" href="https://max.ru/u/f9LHodD0cOJpxVina4POaWorB_iFOHaIWOB_hVCMqBZT5lketcgqeZcBwAc" target="blank">
 											<img src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/max-ico.svg" />
+					get_stylesheet_directory_uri() .
+					'/img/ico/max-ico.svg" />
 										</a>
 									</li>
 									<!-- End mobile menu -->
 								</ul>
 							',
-     	"depth" => 2,
-     	"walker" => new bootstrap_5_wp_nav_menu_walker(),
-     ]); ?>
+					"depth" => 2,
+					"walker" => new bootstrap_5_wp_nav_menu_walker(),
+	 ]); ?>
 				</div>
 			</div>
 		</nav>
 	</header>
 
 	<!-- ==========================================================================
-     ХЛЕБНЫЕ КРОШКИ
-     ========================================================================== -->
+	 ХЛЕБНЫЕ КРОШКИ
+	 ========================================================================== -->
 	<section class="crumbs bg">
 
 	</section>
 
 	<!-- ==========================================================================
-     АКЦИИ ОТ НАШЕЙ ФАБРИКИ
-     ========================================================================== -->
+	 АКЦИИ ОТ НАШЕЙ ФАБРИКИ
+	 ========================================================================== -->
 	<section class="section-stock bg">
 		<div class="container">
 			<div class="section-title-wrapper text-center">
@@ -565,18 +565,18 @@ if (isset($_GET["product"])) {
 			</div>
 			<div class="row">
 				<div class="col-12 col-md-6 mb-4 mb-md-0">
-					<img src="<?php echo $theme_uri; ?>/img/card/action-card.webp" class="stock__img" loading="lazy" alt="Скидка до 25%. Акция до 30 ноября">
+					<img src="<?php echo $theme_uri; ?>/img/card/action-card.webp" class="stock__img" loading="lazy" alt="Скидка до 25%. Акция до 31 декабря">
 				</div>
 				<div class="col-12 col-md-6">
-					<img src="<?php echo $theme_uri; ?>/img/card/action-card-2.webp" class="stock__img" loading="lazy" alt="Беспроцентная рассрочка на 1 год. Акция до 30 ноября">
+					<img src="<?php echo $theme_uri; ?>/img/card/action-card-2.webp" class="stock__img" loading="lazy" alt="Беспроцентная рассрочка на 1 год. Акция до 31 декабря">
 				</div>
 			</div>
 		</div>
 	</section>
 
 	<!-- ==========================================================================
-     ПРИМЕРЫ НАШИХ РАБОТ — карточки категорий
-     ========================================================================== -->
+	 ПРИМЕРЫ НАШИХ РАБОТ — карточки категорий
+	 ========================================================================== -->
 	<section class="works-cat bg">
 		<div class="container">
 			<div class="row">
@@ -623,8 +623,8 @@ if (isset($_GET["product"])) {
 	</section>
 
 	<!-- ==========================================================================
-     ЛИД-ФОРМА
-     ========================================================================== -->
+	 ЛИД-ФОРМА
+	 ========================================================================== -->
 	<section class="lead bg">
 		<img class="lead__photo" src="<?php echo $theme_uri; ?>/img/ico/advantage/lead__photo-2.jpg" alt="" />
 		<div class="container">
@@ -672,8 +672,8 @@ if (isset($_GET["product"])) {
 	</section>
 
 	<!-- ==========================================================================
-     О ФАБРИКЕ
-     ========================================================================== -->
+	 О ФАБРИКЕ
+	 ========================================================================== -->
 	<section class="about bg">
 		<div class="container">
 			<div class="section-title-wrapper text-center">
@@ -694,8 +694,8 @@ if (isset($_GET["product"])) {
 	</section>
 
 	<!-- ==========================================================================
-     ПОЧЕМУ НАМ МОЖНО ДОВЕРИТЬ ЗАКАЗ
-     ========================================================================== -->
+	 ПОЧЕМУ НАМ МОЖНО ДОВЕРИТЬ ЗАКАЗ
+	 ========================================================================== -->
 	<section class="why bg">
 		<div class="container">
 			<div class="section-title-wrapper text-center">
@@ -748,8 +748,8 @@ if (isset($_GET["product"])) {
 	</section>
 
 	<!-- ==========================================================================
-     Video section
-     ========================================================================== -->
+	 Video section
+	 ========================================================================== -->
 	<section class="section-video bg">
 		<div class="container">
 			<div class="section-title-wrapper text-center">
@@ -787,8 +787,8 @@ if (isset($_GET["product"])) {
 	</section>
 
 	<!-- ==========================================================================
-     Reviews section
-     ========================================================================== -->
+	 Reviews section
+	 ========================================================================== -->
 	<section class="section-testimonials bg" id="sp-testimonials">
 		<div class="container">
 			<div class="section-title-wrapper text-center">
@@ -886,8 +886,8 @@ if (isset($_GET["product"])) {
 	</section>
 
 	<!-- ==========================================================================
-     DIRECTOR SECTION
-     ========================================================================== -->
+	 DIRECTOR SECTION
+	 ========================================================================== -->
 	<section class="director bg">
 		<div class="container">
 			<div class="row align-items-center">
@@ -911,13 +911,13 @@ if (isset($_GET["product"])) {
 	</section>
 
 	<!-- ==========================================================================
-     КВИЗ КАЛЬКУЛЯТОРА
-     ========================================================================== -->
+	 КВИЗ КАЛЬКУЛЯТОРА
+	 ========================================================================== -->
 	<?php get_template_part("template-parts/quiz-new/calculator_quiz-new"); ?>
 
 	<!-- ==========================================================================
-     КАК МЫ РАБОТАЕМ
-     ========================================================================== -->
+	 КАК МЫ РАБОТАЕМ
+	 ========================================================================== -->
 	<section class="howto bg" id="sp-kak-zakazat">
 		<div class="container">
 			<div class="section-title-wrapper text-center">
@@ -970,8 +970,8 @@ if (isset($_GET["product"])) {
 	</section>
 
 	<!-- ==========================================================================
-     FAQ section
-     ========================================================================== -->
+	 FAQ section
+	 ========================================================================== -->
 	<section class="faq bg" id="sp-faq">
 		<div class="container">
 			<div class="section-title-wrapper text-center">
@@ -1047,8 +1047,8 @@ if (isset($_GET["product"])) {
 	</section>
 
 	<!-- ==========================================================================
-     ФОРМА: «Уже есть проект от другого производителя?»
-     ========================================================================== -->
+	 ФОРМА: «Уже есть проект от другого производителя?»
+	 ========================================================================== -->
 	<section class="lead lead-2 bg">
 		<img class="lead__photo" src="<?php echo $theme_uri; ?>/img/ico/advantage/lead__photo-1.jpg" alt="" />
 		<div class="container">
@@ -1096,8 +1096,8 @@ if (isset($_GET["product"])) {
 
 
 	<!-- ==========================================================================
-     ПОДВАЛ
-     ========================================================================== -->
+	 ПОДВАЛ
+	 ========================================================================== -->
 	<footer class="footer" id="sp-contacts">
 		<div class="container">
 			<div class="row">
@@ -1126,25 +1126,25 @@ if (isset($_GET["product"])) {
 				<!-- Меню (левая колонка) -->
 				<div class="col-6 col-lg-3 order-3 order-lg-2">
 					<?php wp_nav_menu([
-     	"theme_location" => "footer-menu-left",
-     	"container" => false,
-     	"menu_class" => "footer__menu",
-     	"depth" => 2,
-     	"fallback_cb" => "__return_false",
-     	"walker" => new bootstrap_5_wp_nav_menu_walker(),
-     ]); ?>
+					"theme_location" => "footer-menu-left",
+					"container" => false,
+					"menu_class" => "footer__menu",
+					"depth" => 2,
+					"fallback_cb" => "__return_false",
+					"walker" => new bootstrap_5_wp_nav_menu_walker(),
+	 ]); ?>
 				</div>
 
 				<!-- Меню (правая колонка) -->
 				<div class="col-6 col-lg-3 order-4 order-lg-3">
 					<?php wp_nav_menu([
-     	"theme_location" => "footer-menu-right",
-     	"container" => false,
-     	"menu_class" => "footer__menu",
-     	"depth" => 2,
-     	"fallback_cb" => "__return_false",
-     	"walker" => new bootstrap_5_wp_nav_menu_walker(),
-     ]); ?>
+					"theme_location" => "footer-menu-right",
+					"container" => false,
+					"menu_class" => "footer__menu",
+					"depth" => 2,
+					"fallback_cb" => "__return_false",
+					"walker" => new bootstrap_5_wp_nav_menu_walker(),
+	 ]); ?>
 				</div>
 
 				<!-- Колонка 4: контакты + соцсети -->

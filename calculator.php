@@ -112,12 +112,12 @@ include "header.php"; ?>
 								</button>
 								<div class="collapse navbar-collapse" id="mobail-header-collapse">
 									<?php wp_nav_menu([
-         	"theme_location" => "mobail-header-collapse",
-         	"container" => false,
-         	"menu_class" => "",
-         	"fallback_cb" => "__return_false",
-         	"items_wrap" =>
-         		'
+									"theme_location" => "mobail-header-collapse",
+									"container" => false,
+									"menu_class" => "",
+									"fallback_cb" => "__return_false",
+									"items_wrap" =>
+									'
 												<ul id="%1$s" class="navbar-nav align-items-center ms-auto mb-2 mb-lg-0 %2$s">%3$s
 													<!-- Mobile menu -->
 													<li class="nav-item d-lg-none mobile-item">
@@ -128,8 +128,8 @@ include "header.php"; ?>
 													<li class="nav-item d-lg-none mobile-item">
 														<div>
 															<img  src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
+									get_stylesheet_directory_uri() .
+									'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
 															<span><?php echo $address; ?></span>
 								</div>
 								<a class="nav-link top-menu-tel pt-1 pb-1" href="tel:89856445775">
@@ -137,34 +137,34 @@ include "header.php"; ?>
 								</a>
 								<div class="mb-2" style="font-size: 12px;  font-family: Gilroy-Light;  text-transform: none;">
 									<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/clock-ico.svg" style="width: 10px; position: relative; top: 3px" class="me-1 mb-2" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/clock-ico.svg" style="width: 10px; position: relative; top: 3px" class="me-1 mb-2" />
 									Ежедневно с 8:00 до 22:00
 								</div>
 								</li>
 								<li class="nav-item d-lg-none pb-4">
 									<a class="ico-button pe-2" href="https://wa.me/79856445775?web=1&app_absent=1" target="blank">
 										<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/whatsapp-ico.svg" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/whatsapp-ico.svg" />
 									</a>
 									<a class="ico-button pe-2" href="https://t.me/+79856445775" target="blank">
 										<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/telegram-ico.svg" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/telegram-ico.svg" />
 									</a>
 									<a class="ico-button pe-0" href="https://max.ru/u/f9LHodD0cOJpxVina4POaWorB_iFOHaIWOB_hVCMqBZT5lketcgqeZcBwAc" target="blank">
 										<img src="' .
-         		get_stylesheet_directory_uri() .
-         		'/img/ico/max-ico.svg" />
+									get_stylesheet_directory_uri() .
+									'/img/ico/max-ico.svg" />
 									</a>
 								</li>
 								<!-- End mobile menu -->
 								</ul>
 								',
-         	"depth" => 2,
-         	"walker" => new bootstrap_5_wp_nav_menu_walker(),
-         ]); ?>
+									"depth" => 2,
+									"walker" => new bootstrap_5_wp_nav_menu_walker(),
+		 ]); ?>
 							</div><!-- /#mobail-header-collapse -->
 					</div><!-- /.container -->
 					</nav>
@@ -259,12 +259,12 @@ include "header.php"; ?>
 				</button>
 				<div class="collapse navbar-collapse" id="sliding-header-collapse">
 					<?php wp_nav_menu([
-     	"theme_location" => "sliding-header-collapse",
-     	"container" => false,
-     	"menu_class" => "",
-     	"fallback_cb" => "__return_false",
-     	"items_wrap" =>
-     		'
+					"theme_location" => "sliding-header-collapse",
+					"container" => false,
+					"menu_class" => "",
+					"fallback_cb" => "__return_false",
+					"items_wrap" =>
+					'
 								<ul id="%1$s" class="navbar-nav ms-auto mb-2 mb-lg-0 %2$s">%3$s
 									<!-- Mobile menu -->
 									<li class="nav-item d-lg-none mobile-item">
@@ -275,43 +275,43 @@ include "header.php"; ?>
 									<li  class="nav-item d-lg-none mobile-item mobile-schedule mb-md-2">
 										<div class="location-block">
 											<img  src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
+					get_stylesheet_directory_uri() .
+					'/img/ico/location-ico.svg"  style="width: 10px" class="me-1"/>
 											<span>' .
-     		$address .
-     		'</span>
+					$address .
+					'</span>
 										</div>
 										<a  class="nav-link top-menu-tel pt-1 pb-1"  href="tel:89856445775">
 											8 (985) 644-57-75
 										</a>
 										<img  src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/clock-ico.svg"  style="width: 10px; position: relative; top: 2px"  class="me-1 mb-2"/>
+					get_stylesheet_directory_uri() .
+					'/img/ico/clock-ico.svg"  style="width: 10px; position: relative; top: 2px"  class="me-1 mb-2"/>
 										Ежедневно с 8:00 до 22:00
 									</li>
 									<li class="nav-item d-lg-none pt-2 pb-4">
 										<a class="ico-button pe-2 text-decoration-none" href="https://wa.me/79856445775?web=1&app_absent=1" target="blank">
 											<img src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/whatsapp-ico.svg" />
+					get_stylesheet_directory_uri() .
+					'/img/ico/whatsapp-ico.svg" />
 										</a>
 										<a class="ico-button pe-2 text-decoration-none" href="https://t.me/+79856445775" target="blank">
 											<img src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/telegram-ico.svg" />
+					get_stylesheet_directory_uri() .
+					'/img/ico/telegram-ico.svg" />
 										</a>
 										<a class="ico-button pe-0 text-decoration-none" href="https://max.ru/u/f9LHodD0cOJpxVina4POaWorB_iFOHaIWOB_hVCMqBZT5lketcgqeZcBwAc" target="blank">
 											<img src="' .
-     		get_stylesheet_directory_uri() .
-     		'/img/ico/max-ico.svg" />
+					get_stylesheet_directory_uri() .
+					'/img/ico/max-ico.svg" />
 										</a>
 									</li>
 									<!-- End mobile menu -->
 								</ul>
 							',
-     	"depth" => 2,
-     	"walker" => new bootstrap_5_wp_nav_menu_walker(),
-     ]); ?>
+					"depth" => 2,
+					"walker" => new bootstrap_5_wp_nav_menu_walker(),
+	 ]); ?>
 				</div>
 			</div>
 		</nav>
@@ -337,7 +337,7 @@ include "header.php"; ?>
 				<div class="col-12 col-md-6 mb-3 mb-md-0 section-image order-1 order-md-0">
 					<div class="single-image-wrapper">
 						<div class="approximation img-wrapper position-relative gallery-2691">
-							<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card/action-card.webp" class="d-block w-100 single-product-img rounded-large" loading="lazy" alt="Скидка до 25%. Акция до 30 ноября">
+							<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card/action-card.webp" class="d-block w-100 single-product-img rounded-large" loading="lazy" alt="Скидка до 25%. Акция до 31 декабря">
 						</div>
 					</div>
 				</div>
@@ -345,7 +345,7 @@ include "header.php"; ?>
 				<div class="col-12 col-md-6 mb-0 section-image order-1 order-md-0">
 					<div class="single-image-wrapper">
 						<div class="approximation img-wrapper position-relative gallery-2691">
-							<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card/action-card-2.webp" class="d-block w-100 single-product-img rounded-large" loading="lazy" alt="Беспроцентная рассрочка на 1 год. Акция до 30 ноября">
+							<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card/action-card-2.webp" class="d-block w-100 single-product-img rounded-large" loading="lazy" alt="Беспроцентная рассрочка на 1 год. Акция до 31 декабря">
 						</div>
 					</div>
 				</div>
@@ -411,8 +411,8 @@ include "header.php"; ?>
 						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/whatsapp-ico.svg" class="ico-button" />
 					</a>
 					<!-- a href="https://vk.com/mebelnaya_fabrika_garantshkaf" target="_blank">
-                        <img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/vk.png" class="img-fluid" />
-                    </a -->
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/vk.png" class="img-fluid" />
+					</a -->
 					<a href="https://t.me/+79856445775" target="_blank">
 						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/telegram-ico.svg" class="ico-button" />
 					</a>
@@ -420,8 +420,8 @@ include "header.php"; ?>
 						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/max-ico.svg" class="ico-button" />
 					</a>
 					<!-- a href="#">
-                        <img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/telega.png" class="img-fluid" />
-                    </a -->
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/telega.png" class="img-fluid" />
+					</a -->
 				</div>
 			</div>
 		</div>
@@ -442,17 +442,17 @@ include "header.php"; ?>
 <script>
 function replaceAnchorLinks() {
   const anchors = [
-    '#sp-about',
-    '#sp-testimonials',
-    '#sp-kak-zakazat',
-    '#sp-faq'
+	'#sp-about',
+	'#sp-testimonials',
+	'#sp-kak-zakazat',
+	'#sp-faq'
   ];
   const baseUrl = 'https://garantshkaf.ru/';
 
   anchors.forEach(anchor => {
-    document.querySelectorAll(`a[href="${anchor}"]`).forEach(link => {
-      link.href = baseUrl + anchor;
-    });
+	document.querySelectorAll(`a[href="${anchor}"]`).forEach(link => {
+	  link.href = baseUrl + anchor;
+	});
   });
 }
 
